@@ -1,0 +1,12 @@
+{
+  "clients": 250,
+  "seconds": 15.18,
+  "states": 7250,
+  "unexpectedDisconnects": 0,
+  "downloadMiB": 71.18,
+  "uploadMiB": 56.26,
+  "downloadKiBPerClientSec": 19.21,
+  "eventLoopP99ms": 120.13,
+  "cpuSecondsIncludingSimulatedClients": 11.03,
+  "rssMiB": 268.96
+}

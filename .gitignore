@@ -1,0 +1,11 @@
+.gradle/
+.gradle-home/
+build/
+run/
+.tools/
+relay/node_modules/
+relay/.env
+*.log
+relay/rooms.json
+relay/rooms.json.tmp
+relay/invites/

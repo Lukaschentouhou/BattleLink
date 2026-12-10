@@ -1,0 +1,18 @@
+﻿{
+  "enabled": true,
+  "glow": true,
+  "hud": true,
+  "xaero": true,
+  "networkEnabled": false,
+  "relay": "ws://127.0.0.1:8765",
+  "room": "squad",
+  "token": "",
+  "holdMillis": 220,
+  "maxHudMarkers": 32,
+  "hudX": -1,
+  "hudY": 8,
+  "markerScale": 1.0,
+  "players": {},
+  "prefixes": {},
+  "killPatterns": []
+}

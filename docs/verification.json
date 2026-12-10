@@ -1,0 +1,25 @@
+{
+  "minecraft": "1.21.11",
+  "version": "0.1.0",
+  "javaUnitTests": 7,
+  "relayTests": 13,
+  "clientGameTest": "passed",
+  "xaeroMinimap": "26.6.2",
+  "xaeroWorldMap": "1.47.2",
+  "xaeroLib": "1.8.5",
+  "clientRelayEndToEnd": "passed",
+  "relayCliAndProvisioning": "passed",
+  "real250PlayerClientFps": "not yet measured",
+  "loadTest": {
+    "clients": 250,
+    "seconds": 15.18,
+    "states": 7250,
+    "unexpectedDisconnects": 0,
+    "downloadMiB": 71.18,
+    "uploadMiB": 56.26,
+    "downloadKiBPerClientSec": 19.21,
+    "eventLoopP99ms": 120.13,
+    "cpuSecondsIncludingSimulatedClients": 11.03,
+    "rssMiB": 268.96
+  }
+}

@@ -1,0 +1,2 @@
+4637e3a830640bb94057f4d932dc9c1da2aed1f5ff0fe66a4ee558d9f45b150f  battlelink-0.1.0.jar
+b83ba9fddb42894509f7075f759d3039253fa7840d58f87cde2ec473b6e5634e  BattleLink-0.1.0-complete.zip
